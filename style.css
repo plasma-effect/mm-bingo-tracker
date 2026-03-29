@@ -1,0 +1,189 @@
+/* 全体レイアウト */
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+.category-container {
+  background: #fff;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* カテゴリーヘッダー */
+summary {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 15px;
+  background: #eee;
+  cursor: pointer;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ヘッダー内の各要素 */
+.stats {
+  display: inline-block;
+  width: 9em;
+  flex-shrink: 0;
+  font-family: monospace;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+.category-name {
+  font-weight: bold;
+  font-size: 1.1em;
+  white-space: nowrap;
+}
+
+.header-spacer {
+  flex-grow: 1;
+  /* これでトグルを右端に寄せる */
+}
+
+.sort-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85em;
+  background: #e0e0e0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: default;
+  flex-shrink: 0;
+  margin-right: 10px;
+}
+
+.filter-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85em;
+  font-weight: normal;
+  background: #ddd;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: default;
+  flex-shrink: 0;
+}
+
+/* リストアイテム */
+.item-list {
+  border-top: 1px solid #ddd;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+  gap: 15px;
+  transition: background-color 0.2s;
+}
+
+/* 縦列の幅固定 */
+.priority {
+  width: 5em;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 0.85em;
+}
+
+.status-box {
+  width: 80px;
+  height: 30px;
+  flex-shrink: 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.8em;
+  background-color: #fff;
+}
+
+.name {
+  font-weight: bold;
+  flex: 2;
+}
+
+.place {
+  flex: 1;
+  color: #444;
+}
+
+.memo {
+  flex: 3;
+  font-size: 0.9em;
+  color: #777;
+}
+
+/* 優先度別のテキスト色 */
+.priority.prio-1 {
+  color: #ff5252;
+  font-weight: bold;
+}
+
+/* 高：明るい赤 */
+.priority.prio-2 {
+  color: #66bb6a;
+  font-weight: bold;
+}
+
+/* 中：明るい緑 */
+.priority.prio-3 {
+  color: #1a237e;
+}
+
+/* 低：暗い青 */
+.priority.prio-0,
+.priority.prio-4 {
+  color: #666;
+}
+
+/* 初期・無理 */
+
+/* ステータス別の背景色（行全体） */
+.item.state-candidate {
+  background-color: #fffde7;
+}
+
+/* 候補：淡い黄 */
+.item.state-completed {
+  background-color: #f1f8e9;
+}
+
+/* 達成：淡い緑 */
+
+.item.state-candidate .status-box {
+  background-color: #fff9c4;
+  border-color: #fbc02d;
+}
+
+.item.state-completed .status-box {
+  background-color: #c8e6c9;
+  border-color: #4caf50;
+}
+
+/* 非表示設定 */
+.hidden {
+  display: none !important;
+}
+
+.loading {
+  text-align: center;
+  color: #666;
+}
