@@ -1,93 +1,1311 @@
 [
   {
-    "name": "test data 0",
-    "category": "test category 0",
-    "priority": 4,
-    "place": "test place 0",
-    "memo": "test memo 0"
-  },
-  {
-    "name": "test data 1",
-    "category": "test category 0",
-    "priority": 3,
-    "place": "test place 1",
-    "memo": "test memo 1"
-  },
-  {
-    "name": "test data 2",
-    "category": "test category 0",
-    "priority": 2,
-    "place": "test place 2",
-    "memo": "test memo 2"
-  },
-  {
-    "name": "test data 3",
-    "category": "test category 0",
-    "priority": 1,
-    "place": "test place 3",
-    "memo": "test memo 3"
-  },
-  {
-    "name": "test data 4",
-    "category": "test category 0",
+    "name": "デクナッツの仮面",
+    "category": "お面",
     "priority": 0,
-    "place": "test place 4",
-    "memo": "test memo 4"
+    "place": "初期装備",
+    "memo": ""
   },
   {
-    "name": "test data 5",
-    "category": "test category 1",
-    "priority": 1,
-    "place": "test place 5",
-    "memo": "test memo 5"
-  },
-  {
-    "name": "test data 6",
-    "category": "test category 1",
-    "priority": 1,
-    "place": "test place 6",
-    "memo": "test memo 6"
-  },
-  {
-    "name": "test data 7",
-    "category": "test category 1",
-    "priority": 1,
-    "place": "test place 7",
-    "memo": "test memo 7"
-  },
-  {
-    "name": "test data 8",
-    "category": "test category 1",
-    "priority": 1,
-    "place": "test place 8",
-    "memo": "test memo 8"
-  },
-  {
-    "name": "test data 9",
-    "category": "test category 1",
-    "priority": 1,
-    "place": "test place 9",
-    "memo": "test memo 9"
-  },
-  {
-    "name": "test data 10",
-    "category": "test category 2",
-    "priority": 1,
-    "place": "test place 10",
-    "memo": "test memo 10"
-  },
-  {
-    "name": "test data 11",
-    "category": "test category 2",
+    "name": "ゴロンの仮面",
+    "category": "お面",
     "priority": 2,
-    "place": "test place 11",
-    "memo": "test memo 11"
+    "place": "山里",
+    "memo": "まことのメガネ"
   },
   {
-    "name": "test data 12",
-    "category": "test category 2",
+    "name": "ゾーラの仮面",
+    "category": "お面",
+    "priority": 1,
+    "place": "グレートベイの海岸",
+    "memo": ""
+  },
+  {
+    "name": "巨人の仮面",
+    "category": "お面",
     "priority": 3,
-    "place": "test place 12",
-    "memo": "test memo 12"
+    "place": "ロックビルの神殿・裏",
+    "memo": ""
+  },
+  {
+    "name": "大妖精のお面",
+    "category": "お面",
+    "priority": 1,
+    "place": "クロックタウン東(夜)",
+    "memo": ""
+  },
+  {
+    "name": "ブーさんのお面",
+    "category": "お面",
+    "priority": 3,
+    "place": "執事レース",
+    "memo": "ウッドフォールクリア"
+  },
+  {
+    "name": "まことのお面",
+    "category": "お面",
+    "priority": 3,
+    "place": "沼の蜘蛛館",
+    "memo": "空きビン"
+  },
+  {
+    "name": "石コロのお面",
+    "category": "お面",
+    "priority": 1,
+    "place": "イカーナへの道",
+    "memo": "赤い薬・まことのメガネ"
+  },
+  {
+    "name": "ゲーロのお面",
+    "category": "お面",
+    "priority": 2,
+    "place": "山里",
+    "memo": "ゴロンかゾーラ、肉を持っていく"
+  },
+  {
+    "name": "めおとの面",
+    "category": "お面",
+    "priority": 3,
+    "place": "クロックタウン東(3日目夜)",
+    "memo": "カーフェイイベント完走"
+  },
+  {
+    "name": "隊長のボウシ",
+    "category": "お面",
+    "priority": 2,
+    "place": "墓地",
+    "memo": "ゾーラかフックショット"
+  },
+  {
+    "name": "バクレツのお面",
+    "category": "お面",
+    "priority": 1,
+    "place": "クロックタウン北(1日目夜)",
+    "memo": "カーフェイイベントと両立不可"
+  },
+  {
+    "name": "ウサギずきん",
+    "category": "お面",
+    "priority": 2,
+    "place": "ロマーニ牧場(20時まで)",
+    "memo": "ブレー面"
+  },
+  {
+    "name": "カーフェイのお面",
+    "category": "お面",
+    "priority": 1,
+    "place": "クロックタウン東(8時以降)",
+    "memo": ""
+  },
+  {
+    "name": "ガロのお面",
+    "category": "お面",
+    "priority": 3,
+    "place": "ゴーマンレース",
+    "memo": "エポナの歌"
+  },
+  {
+    "name": "夜更かしのお面",
+    "category": "お面",
+    "priority": 2,
+    "place": "クロックタウン西(3日目夜)",
+    "memo": "巨人の財布・バクレツを取った周のみ"
+  },
+  {
+    "name": "ブレー面",
+    "category": "お面",
+    "priority": 1,
+    "place": "クロックタウン洗濯場(夜)",
+    "memo": ""
+  },
+  {
+    "name": "座長のお面",
+    "category": "お面",
+    "priority": 2,
+    "place": "クロックタウン東(夜)",
+    "memo": "ゴロン・ゾーラ"
+  },
+  {
+    "name": "ギブドのお面",
+    "category": "お面",
+    "priority": 1,
+    "place": "イカーナ渓谷",
+    "memo": ""
+  },
+  {
+    "name": "ポストハット",
+    "category": "お面",
+    "priority": 1,
+    "place": "クロックタウン(3日目)",
+    "memo": "速達を渡す、バクレツと両立不可"
+  },
+  {
+    "name": "キータンのお面",
+    "category": "お面",
+    "priority": 1,
+    "place": "クロックタウン洗濯場(3日目)",
+    "memo": "バクレツと両立不可"
+  },
+  {
+    "name": "ロマーニのお面",
+    "category": "お面",
+    "priority": 3,
+    "place": "クリミア護衛イベント",
+    "memo": ""
+  },
+  {
+    "name": "カマロのお面",
+    "category": "お面",
+    "priority": 1,
+    "place": "タルミナ平原(0時以降)",
+    "memo": "オカリナを消してると不可"
+  },
+  {
+    "name": "鬼神の仮面",
+    "category": "お面",
+    "priority": 4,
+    "place": "月",
+    "memo": ""
+  },
+  {
+    "name": "時の歌",
+    "category": "歌",
+    "priority": 0,
+    "place": "初期装備",
+    "memo": "上の列"
+  },
+  {
+    "name": "いやしの歌",
+    "category": "歌",
+    "priority": 0,
+    "place": "初期装備",
+    "memo": "上の列"
+  },
+  {
+    "name": "大翼の歌",
+    "category": "歌",
+    "priority": 1,
+    "place": "沼地(ウッドフォール側)",
+    "memo": "上の列"
+  },
+  {
+    "name": "エポナの歌",
+    "category": "歌",
+    "priority": 2,
+    "place": "ロマーニ牧場(1日目昼)",
+    "memo": "上の列・弓矢があるとよい"
+  },
+  {
+    "name": "嵐の歌",
+    "category": "歌",
+    "priority": 2,
+    "place": "墓地",
+    "memo": "上の列"
+  },
+  {
+    "name": "目覚めのソナタ",
+    "category": "歌",
+    "priority": 1,
+    "place": "デクナッツ城",
+    "memo": "下の列"
+  },
+  {
+    "name": "半分だけの子守歌/ゴロンのララバイ",
+    "category": "歌",
+    "priority": 2,
+    "place": "ゴロンの里への道",
+    "memo": "下の列・ゴロンが必要"
+  },
+  {
+    "name": "潮騒のボサノバ",
+    "category": "歌",
+    "priority": 2,
+    "place": "グレートベイの海岸",
+    "memo": "下の列・卵集め"
+  },
+  {
+    "name": "ぬけがらのエレジー",
+    "category": "歌",
+    "priority": 3,
+    "place": "イカーナ城",
+    "memo": "下の列・ミラーシールドが必要"
+  },
+  {
+    "name": "誓いの号令",
+    "category": "歌",
+    "priority": 2,
+    "place": "？？？",
+    "memo": "下の列・いずれかのボスを倒す"
+  },
+  {
+    "name": "オドルワの器",
+    "category": "ハート",
+    "priority": 2,
+    "place": "ウッドフォールの神殿",
+    "memo": ""
+  },
+  {
+    "name": "ゴートの器",
+    "category": "ハート",
+    "priority": 3,
+    "place": "スノーヘッドの神殿",
+    "memo": ""
+  },
+  {
+    "name": "グヨーグの器",
+    "category": "ハート",
+    "priority": 2,
+    "place": "グレートベイの神殿",
+    "memo": ""
+  },
+  {
+    "name": "ツインモルドの器",
+    "category": "ハート",
+    "priority": 3,
+    "place": "ロックビルの神殿",
+    "memo": ""
+  },
+  {
+    "name": "時計台のかけら",
+    "category": "ハート",
+    "priority": 0,
+    "place": "クロックタウン南・初期装備",
+    "memo": ""
+  },
+  {
+    "name": "ナベかま亭の？？？",
+    "category": "ハート",
+    "priority": 1,
+    "place": "クロックタウン東",
+    "memo": "紙を渡す・アンジュの手紙が早い"
+  },
+  {
+    "name": "町の射的場",
+    "category": "ハート",
+    "priority": 3,
+    "place": "クロックタウン東",
+    "memo": "弓矢が必要・2回目のパーフェクト"
+  },
+  {
+    "name": "ハニーとダーリンの店",
+    "category": "ハート",
+    "priority": 2,
+    "place": "クロックタウン東",
+    "memo": ""
+  },
+  {
+    "name": "おばあちゃん(短い方)",
+    "category": "ハート",
+    "priority": 2,
+    "place": "クロックタウン東",
+    "memo": "夜更かしのお面が必要"
+  },
+  {
+    "name": "おばあちゃん(長い方)",
+    "category": "ハート",
+    "priority": 2,
+    "place": "クロックタウン東",
+    "memo": "夜更かしのお面が必要"
+  },
+  {
+    "name": "宝箱屋",
+    "category": "ハート",
+    "priority": 2,
+    "place": "クロックタウン東",
+    "memo": "ゴロンが必要"
+  },
+  {
+    "name": "町長公邸",
+    "category": "ハート",
+    "priority": 3,
+    "place": "クロックタウン東",
+    "memo": "めおとのお面"
+  },
+  {
+    "name": "ポストマン10秒",
+    "category": "ハート",
+    "priority": 4,
+    "place": "クロックタウン東",
+    "memo": ""
+  },
+  {
+    "name": "銀行",
+    "category": "ハート",
+    "priority": 4,
+    "place": "クロックタウン西",
+    "memo": "5000ルピーを預ける"
+  },
+  {
+    "name": "剣道場",
+    "category": "ハート",
+    "priority": 1,
+    "place": "クロックタウン西",
+    "memo": ""
+  },
+  {
+    "name": "ローザ姉妹",
+    "category": "ハート",
+    "priority": 1,
+    "place": "クロックタウン西",
+    "memo": ""
+  },
+  {
+    "name": "滑り台横の木の上",
+    "category": "ハート",
+    "priority": 1,
+    "place": "クロックタウン北",
+    "memo": ""
+  },
+  {
+    "name": "デクナッツのプレイスポット",
+    "category": "ハート",
+    "priority": 2,
+    "place": "クロックタウン北",
+    "memo": ""
+  },
+  {
+    "name": "動く草",
+    "category": "ハート",
+    "priority": 1,
+    "place": "クロックタウン北・ミルクロード",
+    "memo": "キータンのお面"
+  },
+  {
+    "name": "三角ポスト",
+    "category": "ハート",
+    "priority": 2,
+    "place": "クロックタウン",
+    "memo": "ポストハット"
+  },
+  {
+    "name": "ピーハット",
+    "category": "ハート",
+    "priority": 1,
+    "place": "タルミナ平原・南西",
+    "memo": ""
+  },
+  {
+    "name": "ドドンゴ",
+    "category": "ハート",
+    "priority": 1,
+    "place": "タルミナ平原・北西",
+    "memo": ""
+  },
+  {
+    "name": "アキンドナッツ",
+    "category": "ハート",
+    "priority": 1,
+    "place": "タルミナ平原・東",
+    "memo": "100ルピー必要"
+  },
+  {
+    "name": "蜂の巣",
+    "category": "ハート",
+    "priority": 1,
+    "place": "タルミナ平原・西",
+    "memo": "ゾーラが必要"
+  },
+  {
+    "name": "ゴシップストーン",
+    "category": "ハート",
+    "priority": 2,
+    "place": "タルミナ平原",
+    "memo": ""
+  },
+  {
+    "name": "沼地への道の木の上",
+    "category": "ハート",
+    "priority": 1,
+    "place": "沼地への道",
+    "memo": ""
+  },
+  {
+    "name": "沼の射的場",
+    "category": "ハート",
+    "priority": 3,
+    "place": "沼地への道",
+    "memo": "パーフェクト2回"
+  },
+  {
+    "name": "沼地のアキンドナッツのかけら",
+    "category": "ハート",
+    "priority": 1,
+    "place": "沼地",
+    "memo": ""
+  },
+  {
+    "name": "観光ガイド",
+    "category": "ハート",
+    "priority": 2,
+    "place": "沼地",
+    "memo": "チンクルを撮る"
+  },
+  {
+    "name": "的あてボートクルーズ",
+    "category": "ハート",
+    "priority": 3,
+    "place": "沼地",
+    "memo": "要ウッドフォールクリア"
+  },
+  {
+    "name": "デクナッツの城のかけら",
+    "category": "ハート",
+    "priority": 1,
+    "place": "デクナッツの城",
+    "memo": ""
+  },
+  {
+    "name": "ウッドフォールの宝箱",
+    "category": "ハート",
+    "priority": 1,
+    "place": "ウッドフォール",
+    "memo": ""
+  },
+  {
+    "name": "ドッグレース",
+    "category": "ハート",
+    "priority": 3,
+    "place": "ロマニー牧場",
+    "memo": "150ルピー以上の勝ちで入手"
+  },
+  {
+    "name": "ゲーロのかけら",
+    "category": "ハート",
+    "priority": 4,
+    "place": "山里(春)",
+    "memo": "春にしてクロックタウン・沼地・ウッドフォール・グレートベイの蛙を招集"
+  },
+  {
+    "name": "ゴロンの里への道のかけら",
+    "category": "ハート",
+    "priority": 4,
+    "place": "ゴロンの里への道(春)",
+    "memo": "ゾーラが必要"
+  },
+  {
+    "name": "ゴロンの里のアキンドナッツのかけら",
+    "category": "ハート",
+    "priority": 1,
+    "place": "ゴロンの里",
+    "memo": ""
+  },
+  {
+    "name": "スノーヘッドへの道のかけら",
+    "category": "ハート",
+    "priority": 2,
+    "place": "スノーヘッドへの道",
+    "memo": ""
+  },
+  {
+    "name": "海の蜘蛛館",
+    "category": "ハート",
+    "priority": 2,
+    "place": "グレートベイの海岸",
+    "memo": "RBRBRB"
+  },
+  {
+    "name": "崖のくぼみ",
+    "category": "ハート",
+    "priority": 2,
+    "place": "グレートベイの海岸",
+    "memo": "フックショットが必要"
+  },
+  {
+    "name": "海洋研究所",
+    "category": "ハート",
+    "priority": 2,
+    "place": "グレートベイの海岸",
+    "memo": "魚が必要"
+  },
+  {
+    "name": "ジャンプゲーム",
+    "category": "ハート",
+    "priority": 3,
+    "place": "グレートベイの海岸",
+    "memo": "要グレートベイクリア"
+  },
+  {
+    "name": "海賊の砦の牢屋の中",
+    "category": "ハート",
+    "priority": 3,
+    "place": "海賊の砦",
+    "memo": ""
+  },
+  {
+    "name": "トンガリ岩のかけら",
+    "category": "ハート",
+    "priority": 3,
+    "place": "トンガリ岩",
+    "memo": "タツノオトシゴが必要(Weid B)"
+  },
+  {
+    "name": "ゾーラの岬の滝",
+    "category": "ハート",
+    "priority": 1,
+    "place": "ゾーラの岬",
+    "memo": ""
+  },
+  {
+    "name": "ビーバーレース",
+    "category": "ハート",
+    "priority": 4,
+    "place": "ゾーラの岬",
+    "memo": "4戦必要"
+  },
+  {
+    "name": "グレートベイのアキンドナッツのかけら",
+    "category": "ハート",
+    "priority": 1,
+    "place": "ゾーラホール",
+    "memo": "ゾーラが必要"
+  },
+  {
+    "name": "エバンの部屋",
+    "category": "ハート",
+    "priority": 1,
+    "place": "ゾーラホール",
+    "memo": "→→↓A＿A↓→A＿←←→↓＿↓→←↓"
+  },
+  {
+    "name": "墓の下",
+    "category": "ハート",
+    "priority": 2,
+    "place": "イカーナの墓場",
+    "memo": "2日目の墓、1日目の墓から行く"
+  },
+  {
+    "name": "イカーナのアキンドナッツのかけら",
+    "category": "ハート",
+    "priority": 1,
+    "place": "イカーナ渓谷",
+    "memo": ""
+  },
+  {
+    "name": "幽霊小屋",
+    "category": "ハート",
+    "priority": 2,
+    "place": "イカーナ渓谷",
+    "memo": "ハート4以上必要"
+  },
+  {
+    "name": "秘密のほこら",
+    "category": "ハート",
+    "priority": 4,
+    "place": "イカーナ渓谷",
+    "memo": "ハート16以上必要"
+  },
+  {
+    "name": "イカーナ古城の中庭",
+    "category": "ハート",
+    "priority": 2,
+    "place": "イカーナ渓谷",
+    "memo": ""
+  },
+  {
+    "name": "オドルワダンジョン",
+    "category": "ハート",
+    "priority": 4,
+    "place": "月の中",
+    "memo": ""
+  },
+  {
+    "name": "ゴートダンジョン",
+    "category": "ハート",
+    "priority": 4,
+    "place": "月の中",
+    "memo": ""
+  },
+  {
+    "name": "グヨーグダンジョン",
+    "category": "ハート",
+    "priority": 4,
+    "place": "月の中",
+    "memo": ""
+  },
+  {
+    "name": "ツインモルドダンジョン",
+    "category": "ハート",
+    "priority": 4,
+    "place": "月の中",
+    "memo": ""
+  },
+  {
+    "name": "氷の矢",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 3,
+    "place": "",
+    "memo": "BLTR 1"
+  },
+  {
+    "name": "デクの棒",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 1,
+    "place": "",
+    "memo": "BLTR 1"
+  },
+  {
+    "name": "写し絵の箱",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 2,
+    "place": "",
+    "memo": "BLTR 1"
+  },
+  {
+    "name": "空きビン1",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 1,
+    "place": "",
+    "memo": "BLTR 1"
+  },
+  {
+    "name": "光の矢",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 2,
+    "place": "",
+    "memo": "BLTR 2"
+  },
+  {
+    "name": "デクの実",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 1,
+    "place": "",
+    "memo": "BLTR 2"
+  },
+  {
+    "name": "まことのメガネ",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 1,
+    "place": "",
+    "memo": "BLTR 2"
+  },
+  {
+    "name": "空きビン2",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 2,
+    "place": "",
+    "memo": "BLTR 2"
+  },
+  {
+    "name": "月の涙",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 1,
+    "place": "",
+    "memo": "BLTR 3"
+  },
+  {
+    "name": "魔法のマメ",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 2,
+    "place": "",
+    "memo": "BLTR 3"
+  },
+  {
+    "name": "フックショット",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 2,
+    "place": "",
+    "memo": "BLTR 3"
+  },
+  {
+    "name": "空きビン3",
+    "category": "Cアイテム(斜め基準)",
+    "priority": 3,
+    "place": "",
+    "memo": "BLTR 3"
+  },
+  {
+    "name": "ボンバーズ",
+    "category": "シール",
+    "priority": 0,
+    "place": "",
+    "memo": "pass: 54321"
+  },
+  {
+    "name": "アンジュ",
+    "category": "シール",
+    "priority": 3,
+    "place": "",
+    "memo": "めおと+宿の鍵"
+  },
+  {
+    "name": "カーフェイ",
+    "category": "シール",
+    "priority": 3,
+    "place": "",
+    "memo": "めおと"
+  },
+  {
+    "name": "マニ屋のおじさん",
+    "category": "シール",
+    "priority": 2,
+    "place": "",
+    "memo": "キータンと夜更かし"
+  },
+  {
+    "name": "おふくろさん",
+    "category": "シール",
+    "priority": 1,
+    "place": "",
+    "memo": "バクレツ"
+  },
+  {
+    "name": "ロマニー",
+    "category": "シール",
+    "priority": 2,
+    "place": "",
+    "memo": "エポナとお化け退治"
+  },
+  {
+    "name": "クリミア",
+    "category": "シール",
+    "priority": 2,
+    "place": "",
+    "memo": "護衛イベント"
+  },
+  {
+    "name": "ドトール",
+    "category": "シール",
+    "priority": 3,
+    "place": "",
+    "memo": "めおとのお面イベント後"
+  },
+  {
+    "name": "アロマ夫人",
+    "category": "シール",
+    "priority": 1,
+    "place": "",
+    "memo": "カーフェイのお面・シャトーロマーニ"
+  },
+  {
+    "name": "トトさん",
+    "category": "シール",
+    "priority": 2,
+    "place": "",
+    "memo": "座長のお面"
+  },
+  {
+    "name": "ゴーマン座長",
+    "category": "シール",
+    "priority": 2,
+    "place": "",
+    "memo": "座長のお面"
+  },
+  {
+    "name": "ポストマン",
+    "category": "シール",
+    "priority": 4,
+    "place": "",
+    "memo": "10秒"
+  },
+  {
+    "name": "ローザ姉妹",
+    "category": "シール",
+    "priority": 1,
+    "place": "",
+    "memo": "カマロのお面が必要"
+  },
+  {
+    "name": "？？？",
+    "category": "シール",
+    "priority": 1,
+    "place": "",
+    "memo": "紙"
+  },
+  {
+    "name": "アンジュのおばあさん",
+    "category": "シール",
+    "priority": 2,
+    "place": "",
+    "memo": "話2種"
+  },
+  {
+    "name": "カマロ",
+    "category": "シール",
+    "priority": 1,
+    "place": "",
+    "memo": "カマロのお面"
+  },
+  {
+    "name": "ナデクロさん",
+    "category": "シール",
+    "priority": 2,
+    "place": "",
+    "memo": "ウサギずきん"
+  },
+  {
+    "name": "ゴーマン兄弟",
+    "category": "シール",
+    "priority": 3,
+    "place": "",
+    "memo": "ゴーマンレースと護衛イベント"
+  },
+  {
+    "name": "シロウくん",
+    "category": "シール",
+    "priority": 1,
+    "place": "",
+    "memo": "石コロのお面"
+  },
+  {
+    "name": "グル・グルさん",
+    "category": "シール",
+    "priority": 1,
+    "place": "",
+    "memo": "ブレー面"
+  },
+  {
+    "name": "ウッドフォールのマップ",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 1,
+    "place": "ウッドフォールの神殿",
+    "memo": ""
+  },
+  {
+    "name": "ウッドフォールのコンパス",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 1,
+    "place": "ウッドフォールの神殿",
+    "memo": ""
+  },
+  {
+    "name": "ウッドフォールのボス鍵",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 1,
+    "place": "ウッドフォールの神殿",
+    "memo": ""
+  },
+  {
+    "name": "スノーヘッドのマップ",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 2,
+    "place": "スノーヘッドの神殿",
+    "memo": ""
+  },
+  {
+    "name": "スノーヘッドのコンパス",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 2,
+    "place": "スノーヘッドの神殿",
+    "memo": ""
+  },
+  {
+    "name": "スノーヘッドのボス鍵",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 2,
+    "place": "スノーヘッドの神殿",
+    "memo": ""
+  },
+  {
+    "name": "グレートベイのマップ",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 2,
+    "place": "グレートベイの神殿",
+    "memo": ""
+  },
+  {
+    "name": "グレートベイのコンパス",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 2,
+    "place": "グレートベイの神殿",
+    "memo": ""
+  },
+  {
+    "name": "グレートベイのボス鍵",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 2,
+    "place": "グレートベイの神殿",
+    "memo": ""
+  },
+  {
+    "name": "ロックビルのマップ",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 2,
+    "place": "ロックビルの神殿",
+    "memo": ""
+  },
+  {
+    "name": "ロックビルのコンパス",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 2,
+    "place": "ロックビルの神殿",
+    "memo": ""
+  },
+  {
+    "name": "ロックビルのボス鍵",
+    "category": "マップ/コンパス/ボス鍵",
+    "priority": 3,
+    "place": "ロックビルの神殿",
+    "memo": ""
+  },
+  {
+    "name": "ボンバーズ",
+    "category": "手帳の写真",
+    "priority": 0,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "アンジュ",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "カーフェイ",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "マニ屋のおじさん",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "おふくろさん",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ロマニー",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "クリミア",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ドトール",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "アロマ夫人",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "トトさん",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ゴーマン座長",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ポストマン",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ローザ姉妹",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "？？？",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "アンジュのおばあさん",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "カマロ",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ナデクロさん",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ゴーマン兄弟",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "シロウくん",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "グル・グルさん",
+    "category": "手帳の写真",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "クロックタウンの雑貨屋",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "天文観測所",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "グレートベイの海岸・砦近く",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ゾーラの岬・妖精の泉側",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ゾーラの岬・ビーバーレース側",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ゾーラホール・中央",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "山里・鍛冶屋の裏",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ゴロンの里への道",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ゴロンの里・大バクダン屋",
+    "category": "カカシ",
+    "priority": 2,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "スノーヘッドへの道",
+    "category": "カカシ",
+    "priority": 2,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "スノーヘッドの神殿・中央",
+    "category": "カカシ",
+    "priority": 2,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "スノーヘッドの神殿・妖精部屋",
+    "category": "カカシ",
+    "priority": 2,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "イカーナへの道",
+    "category": "カカシ",
+    "priority": 2,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ロックビル・リーデット",
+    "category": "カカシ",
+    "priority": 2,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ロックビル・フクロウ像の下",
+    "category": "カカシ",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "赤いクスリ",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": "本物ビン限定"
+  },
+  {
+    "name": "緑のクスリ",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": "本物ビン限定"
+  },
+  {
+    "name": "青いクスリ",
+    "category": "空きビンの中身",
+    "priority": 2,
+    "place": "",
+    "memo": "本物ビン限定"
+  },
+  {
+    "name": "妖精",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "デク姫",
+    "category": "空きビンの中身",
+    "priority": 2,
+    "place": "",
+    "memo": "要ウッドフォールクリア"
+  },
+  {
+    "name": "ミルク",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": "本物ビン限定"
+  },
+  {
+    "name": "ハーフミルク",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": "Equip Swapを活用可能"
+  },
+  {
+    "name": "シャトーロマーニ",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": "本物ビン限定"
+  },
+  {
+    "name": "魚",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "虫",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ポウ",
+    "category": "空きビンの中身",
+    "priority": 4,
+    "place": "",
+    "memo": "ロックビルの神殿・裏のみ"
+  },
+  {
+    "name": "ビッグポウ",
+    "category": "空きビンの中身",
+    "priority": 3,
+    "place": "",
+    "memo": "井戸の下・マメ(5個)→実(10個)→爆弾(10個)、右→まっすぐ→左の順"
+  },
+  {
+    "name": "泉の水",
+    "category": "空きビンの中身",
+    "priority": 1,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "温泉のお湯",
+    "category": "空きビンの中身",
+    "priority": 2,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "ゾーラの卵",
+    "category": "空きビンの中身",
+    "priority": 2,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "タツノオトシゴ",
+    "category": "空きビンの中身",
+    "priority": 4,
+    "place": "",
+    "memo": ""
+  },
+  {
+    "name": "魔法のキノコ",
+    "category": "空きビンの中身",
+    "priority": 4,
+    "place": "",
+    "memo": "要ブーさんのお面"
+  },
+  {
+    "name": "砂金",
+    "category": "空きビンの中身",
+    "priority": 4,
+    "place": "",
+    "memo": "ゴロンレース"
   }
 ]
